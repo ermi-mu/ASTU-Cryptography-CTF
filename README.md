@@ -37,7 +37,7 @@ XOR-Decryption-Tool/
 Clone the repository:
 
 ```bash
-git clone https://github.com/ermi-mu/XOR-Decryption-Tool.git
+git clone https://github.com/ermi-mu/ASTU-Cryptography-CTF
 ```
 
 Navigate into the directory:
